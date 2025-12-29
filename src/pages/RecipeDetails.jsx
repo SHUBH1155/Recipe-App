@@ -16,7 +16,7 @@ function RecipeDetails() {
 
   return (
     <div className="max-w-4xl mx-auto bg-white p-6 rounded-xl shadow mt-6">
-      <Link to="/" className="text-blue-600 no-underline">⬅ Back</Link>
+      <Link to="/" className="text-blue-600">⬅ Back</Link>
 
       <h1 className="text-3xl font-bold mt-4">{meal.strMeal}</h1>
       <img
